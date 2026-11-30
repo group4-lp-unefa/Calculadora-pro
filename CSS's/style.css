@@ -3,8 +3,12 @@ body{
     flex-direction: column;
     justify-content: space-around;
     align-items: center;
-    height: 100vh;
-    background-color: rgb(38, 27, 78);
+    font-family: sans-serif;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size:cover;
+    background-attachment: fixed;
+    background-image: url("../imagenes/fachada2.png");
 }
 .centro{
     display: flex;
@@ -12,14 +16,14 @@ body{
     flex-direction: row;
     justify-content: center;
     align-items:center;
-    background-color: rgb(18, 18, 56);
     padding: 1rem;
     border-radius: 15px;
-    box-shadow: 7px 7px 10px black;
+    
 }
 .contenedor-izquierda{
-    width: 351px;
-    height: 351px;
+    width: 430px;
+    height: 470px;
+    transform: translate(-250px);
     overflow: hidden;
     border-radius: 100%;
     border: 7px solid black;
@@ -33,6 +37,7 @@ body{
     display: flex;
     flex-direction: column;
     justify-content: center;
+    transform: translate(150px);
     align-items:center   
 }
 .calculadora{
@@ -43,7 +48,8 @@ body{
     gap: 10px;
 }
 h1, h2, h5,p, li{
-    color: aliceblue
+    text-shadow: 1px 1px 0px black;
+    color: rgb(255, 255, 255)
 }
 h1{
     font-size: 3rem;
@@ -54,4 +60,11 @@ h2{
 }
 span{
     color: rgb(230, 165, 3);
+}
+ul{
+    justify-content: center;
+    align-content: center;
+    background-color: rgba(155, 155, 155, 0.5) ;
+    box-shadow: 0px 0px 7px black;
+    padding: 20px;
 }
