@@ -16,17 +16,42 @@
                     <img src="/imagenes/logo unefa.jpg" alt="" title="Universidad Nacional Experimental Politecnica de la Fuerza Armada Nacional" >
                 </div>
                 <form class="contenedor-derecho">
-                    <h2>Sumador</h2>
-                    <h5>los valores que sumaste</h5>
+                    <h2>Calculadora</h2>
                     <div class="calculadora">
-                        <input type="text" id="primer-dato">
-                        <input type="text" id="segundo-dato">
+                        <p class="cuadro-resultado">
+                            
+                            <span id="resultado"> </span>
+                        </p>
+                        <div class="liena-1">
+                            <button> 1 </button>
+                            <button> 2 </button>
+                            <button> 3 </button>
+                            <button class="operacion"> - </button>
+                        </div>
+                            <div class="linea-2">
+                            <button> 4 </button>
+                            <button> 5 </button>
+                            <button> 6 </button>
+                            <button class="operacion"> + </button>
+                        </div>
+                        <div class="linea-3">
+                            <button> 7 </button>
+                            <button> 8 </button>
+                            <button> 9 </button>
+                            <button class="operacion"> x </button>
+                        </div>
+                        <div class="liena-4">
+                            <button> 0 </button>
+                            <button> . </button>
+                            <button> = </button>
+                            <button class="operacion"> ÷ </button>
+                        </div>
+                        <div class="linea-5">
+                            <button class="borrar"> AC </button>
+                            <button class="borrar"> C </button>
+                        </div>
+                        
                     </div>
-                    <p>
-                        Resultado: 
-                        <span id="resultado"></span>
-                    </p>
-                    <button type="submit">volver a sumar</button>
                 </form>
             </div>
         </div>

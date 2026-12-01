@@ -18,12 +18,11 @@ body{
     align-items:center;
     padding: 1rem;
     border-radius: 15px;
-    
 }
 .contenedor-izquierda{
-    width: 430px;
-    height: 470px;
-    transform: translate(-250px);
+    width: 500px;
+    height: 580px;
+    transform: translate(-150px);
     overflow: hidden;
     border-radius: 100%;
     border: 7px solid black;
@@ -37,8 +36,14 @@ body{
     display: flex;
     flex-direction: column;
     justify-content: center;
+    width: 430px;
+    height: 490px;
+    background-color:color-mix(in srgb, rgb(6, 5, 58) 70%, transparent 70%) ;
     transform: translate(150px);
-    align-items:center   
+    border: 7px solid black;
+    align-items:center ;
+    padding: 1rem;
+    border-radius: 10%;
 }
 .calculadora{
     display: flex;
@@ -46,6 +51,7 @@ body{
     justify-content: center;
     align-items: center;
     gap: 10px;
+    width: 100%;
 }
 h1, h2, h5,p, li{
     text-shadow: 1px 1px 0px black;
@@ -59,7 +65,7 @@ h2{
     margin: 0;
 }
 span{
-    color: rgb(230, 165, 3);
+    color: rgb(238, 238, 238);
 }
 ul{
     justify-content: center;
@@ -67,4 +73,28 @@ ul{
     background-color: rgba(155, 155, 155, 0.5) ;
     box-shadow: 0px 0px 7px black;
     padding: 20px;
+}
+.cuadro-resultado {
+    background-color: color-mix(in srgb, black 50%, transparent 50%) ;
+    box-shadow: 0px 0px 0px black;
+    color: rgb(238, 238, 238);
+    width: 100%;
+    height: 3rem;
+    font-size: 1.5rem;
+}
+button{
+    color: rgb(100, 100, 100);
+    background-color: rgb(32, 32, 32);
+    border-color: rgb(36, 35, 35) ;
+    height: 65px;
+    width: 65px;
+    font-size: 1.5rem;
+}
+.operacion{
+    background-color:  rgb(34, 192, 255);
+    color: rgb(34, 34, 34);
+}
+.borrar{
+    background-color:  rgb(138, 15, 15);
+    color: rgb(36, 3, 3);
 }
